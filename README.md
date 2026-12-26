@@ -13,7 +13,7 @@ Run `build.bat` to install. Run `Uninstall.bat` to remove.
 ## Code signing policy
 Free code signing provided by [SignPath.io](https://about.signpath.io), certificate by [SignPath Foundation](https://signpath.org).
 
-- Committer, reviewer and approver: YOUR-GITHUB-USERNAME
+- Committer, reviewer and approver: gannamanikowshik
 - Privacy: This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it.
 
 ## Credits
