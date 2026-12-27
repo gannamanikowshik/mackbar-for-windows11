@@ -2,7 +2,7 @@
 setlocal
 cd /d "%~dp0"
 if not exist "MacBar.cs" (
-  echo MacBar.cs was not found in: %~dp0
+    echo MacBar.cs was not found in this folder.
   echo Extract the whole zip first, then run build.bat from the extracted folder.
   pause
   exit /b 1
